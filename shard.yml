@@ -1,0 +1,10 @@
+name: ara6070
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Neighborhood Schools & Courses Curator — School transport and routes organizer (ARA 6070, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6070:
+    main: src/main.cr

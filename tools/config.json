@@ -1,0 +1,33 @@
+{
+ "n": 6070,
+ "name": "Neighborhood Schools & Courses Curator",
+ "function": "School transport and routes organizer",
+ "palette": "#f97316",
+ "layout": "route",
+ "port": 60700,
+ "defaults": [
+  18.0,
+  6.0,
+  1.0,
+  8.0
+ ],
+ "result": [
+  12.0,
+  1.5,
+  14.0,
+  33.33
+ ],
+ "inputs": [
+  "School transport routes and stops to organize",
+  "Routes already organized",
+  "Routes reviewed per week",
+  "Weeks before classes start"
+ ],
+ "outputs": [
+  "Routes still to organize",
+  "Needed per week",
+  "Projected routes ready",
+  "Route progress (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M22 92 C44 92 40 44 62 44 C82 44 80 26 98 26\" fill=\"none\" stroke=\"#f97316\" stroke-width=\"5\" stroke-dasharray=\"2 9\" stroke-linecap=\"round\"/><circle cx=\"22\" cy=\"92\" r=\"9\" fill=\"none\" stroke=\"#f97316\" stroke-width=\"5\"/><circle cx=\"62\" cy=\"44\" r=\"7\" fill=\"#f97316\"/><rect x=\"86\" y=\"66\" width=\"26\" height=\"30\" rx=\"6\" fill=\"none\" stroke=\"#f97316\" stroke-width=\"5\"/><path d=\"M86 82 h26 M94 96 v6 M104 96 v6\" stroke=\"#f97316\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>"
+}
